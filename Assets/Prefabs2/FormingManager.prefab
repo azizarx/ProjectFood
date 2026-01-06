@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2129111806600343601
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 368527363881576356}
+  - component: {fileID: 3144077512719691243}
+  m_Layer: 0
+  m_Name: FormingManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &368527363881576356
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2129111806600343601}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.4050007, y: 0.2943805, z: 1379.8234}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3144077512719691243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2129111806600343601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 021633c8965bd4a4d88c4be4431f22f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DishName: Banana Bread
+  dishImage: {fileID: 21300000, guid: b1ae0204ccd9a964ea1ff43ade501a80, type: 3}
+  correctIngredients:
+  - {fileID: 21300000, guid: be2cf79a35cb1c140b66e31b3faa0896, type: 3}
+  - {fileID: 21300000, guid: 41c6a798d4521b241a6ace20847ed011, type: 3}
+  - {fileID: 21300000, guid: e245980a94dec9e44b8c8355a48d4fba, type: 3}
+  - {fileID: 21300000, guid: 61cf281bf14bf8446893b5104b50cd06, type: 3}
+  - {fileID: 21300000, guid: 13ebe67576e32914ebefe840d4d19ba0, type: 3}
+  wrongIngredients:
+  - {fileID: 21300000, guid: fe057b4d04ca7284e98fb70c10d1775d, type: 3}
+  - {fileID: 21300000, guid: 243a22df08d5c584b948fb1b6c1b4d8c, type: 3}
+  - {fileID: 21300000, guid: 1c640d875d6fa254197952577658aa83, type: 3}
+  - {fileID: 21300000, guid: e407ed5bf6b5735438547e6eda392028, type: 3}
+  - {fileID: 21300000, guid: bf527da2f21d1e24ca8a44eefeebf765, type: 3}
+  - {fileID: 21300000, guid: 112151a3c0d684a41bcad0c683481a73, type: 3}
+  totalQTECount: 10
+  timePerQTE: 2
+  requiredSuccessRate: 0.8
+  possibleKeys: 610000007300000064000000660000006a0000006b0000006c000000
+  ingredientSlots:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  ingredientKeyTexts:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  instructionText: {fileID: 0}
+  timerText: {fileID: 0}
+  scoreText: {fileID: 0}
+  timerFillImage: {fileID: 0}
+  dishResultImage: {fileID: 0}
+  qtePanel: {fileID: 0}
+  resultPanel: {fileID: 0}
+  resultText: {fileID: 0}
+  startButton: {fileID: 0}
+  continueButton: {fileID: 0}
+  tryAgainButton: {fileID: 0}
+  successColor: {r: 0, g: 1, b: 0, a: 1}
+  failColor: {r: 1, g: 0, b: 0, a: 1}
+  normalColor: {r: 1, g: 1, b: 1, a: 1}
